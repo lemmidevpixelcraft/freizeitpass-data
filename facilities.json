@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "facilities": [
     {
       "name": "Hungerburgbahn (Nordkette)",
@@ -136,6 +136,11 @@
         {
           "name": "Kofel Ticket Einzelfahrt (Winter 2026/27)",
           "price": 23.7,
+          "audience": "general"
+        },
+        {
+          "name": "Tageskarte (Winter 2026/27)",
+          "price": 55,
           "audience": "general"
         }
       ]
@@ -799,7 +804,7 @@
       "occupancy": "",
       "desc": "",
       "hours": "Sommer- & Winterbetrieb, Zeiten siehe Website (ohne Gewähr)",
-      "notes": "Sommerbetrieb nur eingeschränkt (Kirchenkarbahn, Hohe Mut Bahn) im Hochsommer. Sonderregelung Weltcupwochenende 21.–22.11.2026: Für Skifahrer mit Freizeitticket fällt ein zusätzlicher Eintritt von € 34 pro Erwachsenem bzw. € 20 pro Kind/Jugendlichem (Jahrgänge 2011–2020) an. Fußgänger benötigen für das Eventgelände ein reguläres Stehplatzticket.",
+      "notes": "Sommerbetrieb nur eingeschränkt (Kirchenkarbahn, Hohe Mut Bahn) im Hochsommer.",
       "url": "https://www.gurgl.com",
       "tickets": [
         {
@@ -808,17 +813,17 @@
           "audience": "general"
         },
         {
-          "name": "Tagesticket Ski Winter 2026/27 – Vorsaison (19.11.–04.12., ab)",
+          "name": "Tagesticket Ski Winter 2026/27 – Vorsaison (19.11.–04.12.)",
           "price": 56.5,
           "audience": "general"
         },
         {
-          "name": "Tagesticket Ski Winter 2026/27 – Hauptsaison (ab)",
+          "name": "Tagesticket Ski Winter 2026/27 – Hauptsaison (05.12.2026 - 18.12.2026, 07.01.2027 - 29.01.2027, 27.02.2027 - 18.04.2027)",
           "price": 69.5,
           "audience": "general"
         },
         {
-          "name": "Tagesticket Ski Winter 2026/27 – Topsaison (ab)",
+          "name": "Tagesticket Ski Winter 2026/27 – Topsaison (19.12.2026 - 06.01.2027, 30.01.2027 - 26.02.2027)",
           "price": 75.5,
           "audience": "general"
         }
@@ -1279,7 +1284,7 @@
     {
       "name": "Burglift Stans",
       "category": "bergbahn",
-      "address": "Vogelsang 213a, 6135 Stans",
+      "address": "Am Rain 274, 6135 Stans",
       "lat": 47.3690523,
       "lon": 11.7141616,
       "price": 0.0,
@@ -1329,7 +1334,7 @@
       ]
     },
     {
-      "name": "Sonnenberglift Milders",
+      "name": "Sonnbergbahn Milders",
       "category": "bergbahn",
       "address": "Franz-Senn-Straße 92, 6167 Neustift",
       "lat": 47.098663493856094,
@@ -1345,7 +1350,7 @@
       "desc": "",
       "hours": "Wintersaison (ohne Gewähr)",
       "notes": "",
-      "url": "https://www.stubai.at/skigebiete/uebungslifte-im-tal/",
+      "url": "https://www.stubai.at/interaktive-karte/tour/sonnenbergbahn-milders-neuland/",
       "tickets": [
         {
           "name": "Tageskarte",
