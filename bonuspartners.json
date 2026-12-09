@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "partners": [
     {
       "name": "Ice Magic Innsbruck",
@@ -1131,33 +1131,6 @@
       "locationType": "physical",
       "locationReviewStatus": "checked",
       "locationReviewNote": "Standort Terfens verifiziert."
-    },
-    {
-      "name": "Silvretta Therme Ischgl",
-      "discount": "10 %",
-      "detail": "10 % Rabatt auf alle regulären Eintritts- und Nachzahltarife für Therme (Badewelt), Sauna und Kombi-Tickets an der Thermenkassa in Ischgl. Keine Doppelrabattierungen, nicht online einlösbar. Gültig von 01.10. bis 25.11.2026.",
-      "category": "Wellness",
-      "code": null,
-      "website": "https://www.silvrettatherme.at/",
-      "address": "Silvretta Therme Ischgl: Brandweg 2, 6561 Ischgl",
-      "lat": 47.0132695,
-      "lon": 10.2888147,
-      "locations": [
-        {
-          "id": "ischgl",
-          "name": "Silvretta Therme Ischgl",
-          "address": "Brandweg 2, 6561 Ischgl",
-          "lat": 47.0132695,
-          "lon": 10.2888147,
-          "addressSource": "https://www.silvrettatherme.at/de/Info-Service/Kontakt",
-          "coordinateSource": "https://sgmiatli.com/erleben/winter-aktivitaeten/silvretta-therme/",
-          "checkedAt": "2026-10-06",
-          "coordinateStatus": "provider_map"
-        }
-      ],
-      "locationType": "physical",
-      "locationReviewStatus": "checked",
-      "locationReviewNote": "Adresse und Koordinaten Ischgl verifiziert."
     },
     {
       "name": "IBSF Bob und Skeleton Doppelweltcup",
