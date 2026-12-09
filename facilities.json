@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "facilities": [
     {
       "name": "Hungerburgbahn (Nordkette)",
@@ -1336,7 +1336,7 @@
     {
       "name": "Sonnbergbahn Milders",
       "category": "bergbahn",
-      "address": "Franz-Senn-Straße 92, 6167 Neustift",
+      "address": "Franz-Senn-Weg 92 A, 6167 Neustift-Milders",
       "lat": 47.098663493856094,
       "lon": 11.28037941470501,
       "price": 0.0,
@@ -1457,9 +1457,9 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Wintersaison (ohne Gewähr)",
+      "hours": "Anfang Dezember bis Mitte Februar (witterungsabhängig, ohne Gewähr)",
       "notes": "",
-      "url": "https://www.ikb.at",
+      "url": "https://www.innsbruck.gv.at/freizeit/sport/sportstaetten?sportsTypeFilter=Eislaufen",
       "tickets": [
         {
           "name": "Tageskarte",
@@ -1502,7 +1502,7 @@
     {
       "name": "Eislaufplatz Igls",
       "category": "eislaufen",
-      "address": "Zimmerwiese, 6080 Innsbruck",
+      "address": "Bilgeristraße 24, 6080 Igls",
       "lat": 47.2289642,
       "lon": 11.4140006,
       "price": 0.0,
@@ -1514,7 +1514,7 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Wintersaison (ohne Gewähr)",
+      "hours": "Anfang Dezember bis Mitte Februar (ohne Gewähr)",
       "notes": "",
       "url": "",
       "tickets": [
@@ -1540,9 +1540,9 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Wintersaison (ohne Gewähr)",
+      "hours": "Anfang Dezember bis Anfang Februar (ohne Gewähr)",
       "notes": "",
-      "url": "",
+      "url": "https://www.innsbruck.gv.at/freizeit/sport/sportstaetten?sportsTypeFilter=Eislaufen",
       "tickets": [
         {
           "name": "Tageskarte",
@@ -1592,7 +1592,7 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Wintersaison (ohne Gewähr)",
+      "hours": "Publikumslauf von Ende Oktober bis Mitte Februar (ohne Gewähr)",
       "notes": "",
       "url": "https://www.goetzens.gv.at/Eissportzentrum",
       "tickets": [
@@ -2001,14 +2001,14 @@
       "price": 0.0,
       "maxEntries": 0,
       "timeMin": 0,
-      "perDay": false,
+      "perDay": true,
       "summerPrice": 0.0,
       "winterPrice": 0.0,
       "season": "summer",
       "occupancy": "https://www.ikb.at/baeder/auslastung",
       "desc": "",
       "hours": "Badesaison im Sommer (ohne Gewähr)",
-      "notes": "",
+      "notes": "Mit dem Freizeitticket ist maximal ein Eintritt pro Tag in ein IKB-Bad möglich.",
       "url": "https://www.ikb.at/baeder",
       "tickets": [
         {
@@ -2032,14 +2032,14 @@
       "price": 0.0,
       "maxEntries": 0,
       "timeMin": 0,
-      "perDay": false,
+      "perDay": true,
       "summerPrice": 0.0,
       "winterPrice": 0.0,
       "season": "summer",
       "occupancy": "https://www.ikb.at/baeder/auslastung",
       "desc": "",
       "hours": "Sommersaison (ca. Mai–Sept), siehe IKB (ohne Gewähr)",
-      "notes": "",
+      "notes": "Mit dem Freizeitticket ist maximal ein Eintritt pro Tag in ein IKB-Bad möglich.",
       "url": "https://www.ikb.at/baeder",
       "tickets": [
         {
