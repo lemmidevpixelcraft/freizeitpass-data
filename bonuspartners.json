@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "partners": [
     {
       "name": "Ice Magic Innsbruck",
@@ -1131,33 +1131,6 @@
       "locationType": "physical",
       "locationReviewStatus": "checked",
       "locationReviewNote": "Standort Terfens verifiziert."
-    },
-    {
-      "name": "IBSF Bob und Skeleton Doppelweltcup",
-      "discount": "1+1",
-      "detail": "1+1 Gratis-Ticket an der Tageskassa gegen Vorlage des Freizeittickets für den IBSF Bob und Skeleton Doppelweltcup vom 04.–06.12.2026 sowie 10.–13.12.2026.",
-      "category": "Sport",
-      "code": null,
-      "website": "https://www.olympiaworld.at",
-      "address": "Olympia Eiskanal Innsbruck-Igls: Heiligwasserwiese 1, 6080 Innsbruck-Igls",
-      "lat": 47.2261,
-      "lon": 11.4267,
-      "locations": [
-        {
-          "id": "igls",
-          "name": "Olympia Eiskanal Innsbruck-Igls",
-          "address": "Heiligwasserwiese 1, 6080 Innsbruck-Igls",
-          "lat": 47.2261,
-          "lon": 11.4267,
-          "addressSource": "https://www.olympiaworld.at/events-tickets/ibsf-weltcup-bob-und-skeleton-2026-i/",
-          "coordinateSource": "https://www.olympiaworld.at",
-          "checkedAt": "2026-10-06",
-          "coordinateStatus": "checked"
-        }
-      ],
-      "locationType": "physical",
-      "locationReviewStatus": "checked",
-      "locationReviewNote": "Olympia Eiskanal Igls verifiziert und Koordinaten ergänzt."
     },
     {
       "name": "Vapiano",
