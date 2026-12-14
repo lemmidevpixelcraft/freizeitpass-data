@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "facilities": [
     {
       "name": "Hungerburgbahn (Nordkette)",
@@ -1516,7 +1516,7 @@
       "desc": "",
       "hours": "Anfang Dezember bis Mitte Februar (ohne Gewähr)",
       "notes": "",
-      "url": "",
+      "url": "https://www.innsbruck.info/sport/d/eislaufplaetze.html",
       "tickets": [
         {
           "name": "Tageskarte",
@@ -1566,8 +1566,8 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Eishallen ganzjährig, Zeiten siehe Website (ohne Gewähr).",
-      "notes": "Leihschlittschuhe sind ausreichend vorhanden. Die Verleihgebühr beträgt € 6,50",
+      "hours": "Publikumseislauf saisonal; aktuelle Betriebszeiten des Außeneisrings und der TIWAG Arena siehe Website (ohne Gewähr)",
+      "notes": "Freizeitticket gültig für den Publikumseislauf am Außeneisring und zu ausgewählten Zeiten in der TIWAG Arena. Leihschlittschuhe verfügbar, Verleihgebühr € 6,50.",
       "url": "https://www.olympiaworld.at/angebote/publikums-und-schuleislauf/",
       "tickets": [
         {
