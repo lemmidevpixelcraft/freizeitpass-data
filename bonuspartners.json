@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "partners": [
     {
       "name": "Ice Magic Innsbruck",
@@ -124,20 +124,6 @@
       "locationReviewNote": "Adresse und Koordinaten in Innsbruck verifiziert."
     },
     {
-      "name": "RAIDERS TIROL - FOOTBALL",
-      "discount": "25 %",
-      "detail": "25 % Rabatt auf Tickets bei EFA-Heimspielen in der Saison 2026 an der Tages- oder Abendkassa gegen Vorlage des Freizeittickets.",
-      "category": "Sport",
-      "code": null,
-      "website": "https://www.raiders.at",
-      "address": "Stadionstraße 1 (Tivoli Stadion), 6020 Innsbruck",
-      "lat": 47.2558,
-      "lon": 11.4108,
-      "locationType": "physical",
-      "locationReviewStatus": "checked",
-      "locationReviewNote": "Tivoli Stadion Innsbruck als Spielort verifiziert."
-    },
-    {
       "name": "Padelfield Tirol",
       "discount": "20 %",
       "detail": "20 % auf Online-Platzbuchungen auf padel-field.at mit Code.",
@@ -153,11 +139,11 @@
     },
     {
       "name": "192m-Bungy Europabrücke",
-      "discount": "bis € 60,-",
-      "detail": "Bis € 60,- Ermäßigung beim Online-Kauf eines Jumps (€ 169 statt € 239 vor Ort). Produkt: 192m-Bungy Europabrücke.",
+      "discount": "Rabatt per Gutscheincode",
+      "detail": "Ermäßigung beim Online-Kauf eines 192m-Bungy-Jumps an der Europabrücke mit dem Code 192m-eb-freizeit. Aktuellen Endpreis vor Abschluss der Buchung prüfen.",
       "category": "Erlebnis",
       "code": "192m-eb-freizeit",
-      "website": "https://www.europabruecke.at",
+      "website": "https://europabruecke.at/shop/europabruecke-192m",
       "address": "Europabrücke, 6141 Schönberg im Stubaital",
       "lat": 47.200483,
       "lon": 11.400548,
@@ -239,7 +225,7 @@
     {
       "name": "Holiday on Ice 2027",
       "discount": "15 %",
-      "detail": "-15 % für \"Cinema of Dreams\" in oeticket-VVK und an der Abendkassa.",
+      "detail": "15 % Rabatt auf die Show Cinema of Dreams vom 05.02. bis 07.02.2027 in der Olympiahalle Innsbruck. Einlösbar in den oeticket-Vorverkaufsstellen und an der Abendkassa bei Vorlage des Freizeittickets.",
       "category": "Kultur",
       "code": null,
       "website": "https://www.holidayonice.com",
@@ -542,7 +528,7 @@
     {
       "name": "METROPOL – Tirols Multiplex",
       "discount": "20 %",
-      "detail": "20 % Rabatt auf den Vollpreis deines Kinotickets.",
+      "detail": "20 % Rabatt auf den Vollpreis des Kinotickets bei Vorlage des Freizeittickets.",
       "category": "Kultur",
       "code": null,
       "website": "https://www.metropol-kino.at",
@@ -695,7 +681,7 @@
     {
       "name": "Inntour Active Holidays",
       "discount": "12 %",
-      "detail": "12 % Rabatt auf alle buchbaren Radreisen (ausgenommen Halbpension, Radverleih etc.).",
+      "detail": "12 % Rabatt auf alle buchbaren Radreisen. Ausgenommen sind Zusatzleistungen wie Halbpension, Radverleih und Rücktransfer.",
       "category": "Erlebnis",
       "code": null,
       "website": "https://www.inntour.at",
