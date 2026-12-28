@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "facilities": [
     {
       "name": "Hungerburgbahn (Nordkette)",
@@ -206,7 +206,7 @@
       "season": "yearRound",
       "occupancy": "",
       "desc": "",
-      "hours": "Sommer- & Winterbetrieb, Zeiten siehe Website (ohne Gewähr)",
+      "hours": "Sommerbetrieb siehe Website. Winter 2026/27: 05.12.2026–04.04.2027, täglich 08:30–16:30 Uhr. Tourengeher- und Rodelabende ab 29.12.2026 dienstags und donnerstags: Sektion 1 bis 22:15 Uhr, Sektion 2 bis 20:30 Uhr (witterungsabhängig, ohne Gewähr)",
       "notes": "Die Glungezerbahn fährt in 2 Sektionen bis zur Bergstation Tulfein. Sektion 1 = Talstation zur Mittelstation Halsmarter; Sektion 2 = Mittelstation Halsmarter zur Bergstation Tulfein; Für eine Berg- und Talfahrt bis zur Mittelstation Halsmarter benötigt man 2 Fahrten. Für eine Berg- und Talfahrt bis zur Tulfein Alm benötigt man 4 Fahrten. Winter 2026/27: Freizeitticket auch für die Tourengeher- und Rodelabende gültig. Vorgesehener Abendbetrieb ab 29.12.2026 jeweils Dienstag und Donnerstag, abhängig von den Betriebsbedingungen.",
       "url": "https://www.glungezerbahn.at",
       "tickets": [
@@ -231,10 +231,30 @@
           "audience": "general"
         },
         {
-          "name": "Tagesticket Ski (Winter)",
-          "price": 38.0,
-          "audience": "general"
-        }
+  "name": "Tagesticket Ski (Winter 2026/27)",
+  "price": 59,
+  "audience": "general"
+},
+{
+  "name": "1 Fahrt Winter",
+  "price": 17,
+  "audience": "general"
+},
+{
+  "name": "2 Fahrten Winter",
+  "price": 23.5,
+  "audience": "general"
+},
+{
+  "name": "3 Fahrten Winter",
+  "price": 29,
+  "audience": "general"
+},
+{
+  "name": "4 Fahrten Winter",
+  "price": 35,
+  "audience": "general"
+}
       ]
     },
     {
@@ -1166,7 +1186,7 @@
     {
       "name": "Skilift Geigenbühel Seefeld",
       "category": "bergbahn",
-      "address": "Geigenbühelstraße 505, 6100 Seefeld",
+      "address": "Geigenbühelstraße 520, 6100 Seefeld",
       "lat": 47.3340398,
       "lon": 11.1862739,
       "price": 0.0,
@@ -1607,46 +1627,20 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Anfang Dezember bis Mitte Februar (witterungsabhängig, ohne Gewähr)",
+      "hours": "Wintersaison 28.11.2026–21.02.2027 (witterungsabhängig). Sonderöffnungszeiten: 31.12.2026 von 10:00–18:00 Uhr, 01.01.2027 von 13:00–20:00 Uhr. Gratis Eislaufen am 21.02.2027.",
       "notes": "",
       "url": "https://www.innsbruck.gv.at/freizeit/sport/sportstaetten?sportsTypeFilter=Eislaufen",
       "tickets": [
-        {
-          "name": "Tageskarte",
-          "price": 5.5,
-          "audience": "general"
-        },
-        {
-          "name": "Schlittschuhverleih",
-          "price": 4.5,
-          "audience": "general"
-        }
-      ]
-    },
-    {
-      "name": "Eislaufplatz Sillpark",
-      "category": "eislaufen",
-      "address": "Museumstraße 38, 6020 Innsbruck",
-      "lat": 47.2660527,
-      "lon": 11.4040991,
-      "price": 0.0,
-      "maxEntries": 0,
-      "timeMin": 0,
-      "perDay": false,
-      "summerPrice": 0.0,
-      "winterPrice": 0.0,
-      "season": "winter",
-      "occupancy": "",
-      "desc": "",
-      "hours": "Wintersaison (ohne Gewähr)",
-      "notes": "",
-      "url": "",
-      "tickets": [
-        {
-          "name": "Tageskarte",
-          "price": 4.0,
-          "audience": "general"
-        }
+  {
+    "name": "Eintritt Eislaufen (Winter 2026/27)",
+    "price": 5,
+    "audience": "general"
+  },
+  {
+    "name": "Schlittschuhverleih",
+    "price": 4.3,
+    "audience": "general"
+  }
       ]
     },
     {
@@ -1664,15 +1658,15 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Anfang Dezember bis Mitte Februar (ohne Gewähr)",
+      "hours": "Wintersaison 28.11.2026–21.02.2027 (witterungsabhängig). Sonderöffnungszeiten: 31.12.2026 von 10:00–18:00 Uhr, 01.01.2027 von 13:00–20:00 Uhr. Gratis Eislaufen am 21.02.2027.",
       "notes": "",
       "url": "https://www.innsbruck.info/sport/d/eislaufplaetze.html",
       "tickets": [
         {
-          "name": "Tageskarte",
-          "price": 4.5,
-          "audience": "general"
-        }
+  "name": "Eintritt Eislaufen (Winter 2026/27)",
+  "price": 5,
+  "audience": "general"
+}
       ]
     },
     {
@@ -1690,7 +1684,7 @@
       "season": "winter",
       "occupancy": "",
       "desc": "",
-      "hours": "Anfang Dezember bis Anfang Februar (ohne Gewähr)",
+      "hours": "Wintersaison 28.11.2026–21.02.2027 (witterungsabhängig). Sonderöffnungszeiten: 31.12.2026 von 10:00–18:00 Uhr, 01.01.2027 von 13:00–20:00 Uhr. Gratis Eislaufen am 21.02.2027.",
       "notes": "",
       "url": "https://www.innsbruck.gv.at/freizeit/sport/sportstaetten?sportsTypeFilter=Eislaufen",
       "tickets": [
@@ -1917,7 +1911,7 @@
       "lon": 11.4054,
       "price": 0.0,
       "maxEntries": 0,
-      "timeMin": 0,
+      "timeMin": 240,
       "perDay": true,
       "summerPrice": 0.0,
       "winterPrice": 0.0,
@@ -1925,7 +1919,7 @@
       "occupancy": "https://www.ikb.at/baeder/auslastung",
       "desc": "",
       "hours": "Ganzjährig, Zeiten siehe Website (ohne Gewähr)",
-      "notes": "Laut AGB ganztägig; max. 1 IKB-Bad pro Tag.",
+      "notes": "Mit dem Freizeitticket 4 Stunden pro Besuch; maximal ein Eintritt pro Tag in ein IKB-Bad. Bei Zeitüberschreitung gelten Nachzahltarife. Sauna nicht inkludiert.",
       "url": "https://www.ikb.at/baeder",
       "tickets": [
         {
@@ -2452,7 +2446,7 @@
       "season": "yearRound",
       "occupancy": "",
       "desc": "",
-      "hours": "Zeiten siehe Website (ohne Gewähr)",
+      "hours": "Derzeit nur an ausgewählten Tagen von 14:00–17:00 Uhr geöffnet: 03.01., 04.01., 07.02., 07.03., 04.04., 02.05., 06.06. und 04.07.2027. Weitere Termine siehe Website.",
       "notes": "",
       "url": "https://www.museum-wattens.com/",
       "tickets": [
@@ -2478,7 +2472,7 @@
       "season": "yearRound",
       "occupancy": "",
       "desc": "",
-      "hours": "Mi – Mo 9 – 17 Uhr, letzter Einlass 16.30 Uhr. Sonderöffnungszeiten: 24.12.2026, Heiligabend, 9 – 14 Uhr, Eintritt frei; 25.12.2026, Christtag, geschlossen; 31.12.2026, Silvester, 9 – 14 Uhr; 1.1.2027, Neujahr, geschlossen; 3.1.–4.1.2027, Vierschanzentournee, Museum/Parkplatz geschlossen (ohne Gewähr)",
+      "hours": "Mi – Mo 9 – 17 Uhr, letzter Einlass 16.30 Uhr. Sonderöffnungszeiten: 31.12.2026, Silvester, 9 – 14 Uhr; 01.01.2027, Neujahr, geschlossen; 02.01.–03.01.2027, Vierschanzentournee, Museum/Parkplatz geschlossen (ohne Gewähr)",
       "notes": "Laut AGB 3 Zutritte pro Saison.",
       "url": "https://www.tiroler-landesmuseen.at",
       "tickets": [
@@ -2618,8 +2612,7 @@
       "season": "yearRound",
       "occupancy": "",
       "desc": "",
-      "hours": "Montag bis Freitag: ganzjährig, Samstags: vom 01.04. bis 31.12.2026; während unserer regulären Öffnungszeiten: 10:00 bis 16:00 Uhr; Sonn- und Feiertage geschlossen",
-      "notes": "",
+      "hours": "Geschlossen vom 24.12.2026 bis einschließlich 10.01.2027. Danach Montag bis Freitag 10:00–16:00 Uhr. Samstagsöffnungszeiten 2027 noch nicht bestätigt. Sonn- und Feiertage geschlossen.",      "notes": "",
       "url": "https://www.grassmayr.at",
       "tickets": [
         {
@@ -2675,8 +2668,7 @@
       "season": "yearRound",
       "occupancy": "",
       "desc": "",
-      "hours": "Di – So 9 – 17 Uhr. Sonderöffnungszeiten: 24.12.2026, Heiligabend, 9 – 17 Uhr, Eintritt frei; 25.12.2026, Christtag, geschlossen; 31.12.2026, Silvester, 9 – 14 Uhr; 1.1.2027, Neujahr, geschlossen; 9.2.2027, Faschingsdienstag, 9 – 12 Uhr (ohne Gewähr)",
-      "notes": "Laut AGB 3 Zutritte pro Saison.",
+      "hours": "Di – So 9 – 17 Uhr. Sonderöffnungszeiten: 31.12.2026, Silvester, 9 – 14 Uhr; 01.01.2027, Neujahr, geschlossen; 09.02.2027, Faschingsdienstag, 9 – 12 Uhr (ohne Gewähr)",      "notes": "Laut AGB 3 Zutritte pro Saison.",
       "url": "https://www.tiroler-landesmuseen.at/haeuser/zeughaus-in-innsbruck/",
       "tickets": [
         {
